@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/KirtanPatel-26/leetcode/tree/master/0043-multiply-strings) |
 | [0089-gray-code](https://github.com/KirtanPatel-26/leetcode/tree/master/0089-gray-code) |
+| [0263-ugly-number](https://github.com/KirtanPatel-26/leetcode/tree/master/0263-ugly-number) |
 | [0371-sum-of-two-integers](https://github.com/KirtanPatel-26/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/KirtanPatel-26/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/KirtanPatel-26/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
