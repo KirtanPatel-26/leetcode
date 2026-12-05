@@ -1,24 +1,20 @@
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
-    int n = nums.size();
-    sort(nums.begin(), nums.end());
+        int n = nums.size();
 
-        for(int i=1;i<n;i++){
-            if(nums[i-1] == nums[i]){
+        unordered_map<int,int> freq;
+
+        for(int x : nums){
+            freq[x]++;
+        }
+
+        for(int x : nums){
+            if(freq[x] > 1){
                 return true;
+                break;
             }
         }
         return false;
-
-        // unordered_set<int> st;
-
-        // for(int num :nums){
-        //     if(st.find(num) != st.end()){
-        //         return true;
-        //     }
-        //     st.insert(num);
-        // }
-        // return false;
-     }
+    }
 };
