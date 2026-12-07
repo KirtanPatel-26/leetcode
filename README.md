@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KirtanPatel-26/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KirtanPatel-26/leetcode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/KirtanPatel-26/leetcode/tree/master/0035-search-insert-position) |
+| [0063-unique-paths-ii](https://github.com/KirtanPatel-26/leetcode/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/KirtanPatel-26/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0128-longest-consecutive-sequence](https://github.com/KirtanPatel-26/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/KirtanPatel-26/leetcode/tree/master/0152-maximum-product-subarray) |
@@ -355,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/KirtanPatel-26/leetcode/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/KirtanPatel-26/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/KirtanPatel-26/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0463-island-perimeter](https://github.com/KirtanPatel-26/leetcode/tree/master/0463-island-perimeter) |
@@ -436,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/KirtanPatel-26/leetcode/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/KirtanPatel-26/leetcode/tree/master/0063-unique-paths-ii) |
 | [0152-maximum-product-subarray](https://github.com/KirtanPatel-26/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/KirtanPatel-26/leetcode/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/KirtanPatel-26/leetcode/tree/master/0410-split-array-largest-sum) |
