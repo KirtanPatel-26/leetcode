@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/KirtanPatel-26/leetcode/tree/master/0043-multiply-strings) |
+| [0062-unique-paths](https://github.com/KirtanPatel-26/leetcode/tree/master/0062-unique-paths) |
 | [0089-gray-code](https://github.com/KirtanPatel-26/leetcode/tree/master/0089-gray-code) |
 | [0263-ugly-number](https://github.com/KirtanPatel-26/leetcode/tree/master/0263-ugly-number) |
 | [0371-sum-of-two-integers](https://github.com/KirtanPatel-26/leetcode/tree/master/0371-sum-of-two-integers) |
@@ -434,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/KirtanPatel-26/leetcode/tree/master/0062-unique-paths) |
 | [0152-maximum-product-subarray](https://github.com/KirtanPatel-26/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/KirtanPatel-26/leetcode/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/KirtanPatel-26/leetcode/tree/master/0410-split-array-largest-sum) |
@@ -562,4 +564,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/KirtanPatel-26/leetcode/tree/master/3934-smallest-unique-subarray) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/KirtanPatel-26/leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
