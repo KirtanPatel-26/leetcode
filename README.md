@@ -284,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/KirtanPatel-26/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0709-to-lower-case](https://github.com/KirtanPatel-26/leetcode/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/KirtanPatel-26/leetcode/tree/master/0771-jewels-and-stones) |
+| [0796-rotate-string](https://github.com/KirtanPatel-26/leetcode/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/KirtanPatel-26/leetcode/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/KirtanPatel-26/leetcode/tree/master/0806-number-of-lines-to-write-string) |
 | [0856-score-of-parentheses](https://github.com/KirtanPatel-26/leetcode/tree/master/0856-score-of-parentheses) |
@@ -575,4 +576,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/KirtanPatel-26/leetcode/tree/master/0062-unique-paths) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/KirtanPatel-26/leetcode/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
