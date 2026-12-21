@@ -229,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/KirtanPatel-26/leetcode/tree/master/0062-unique-paths) |
 | [0089-gray-code](https://github.com/KirtanPatel-26/leetcode/tree/master/0089-gray-code) |
 | [0263-ugly-number](https://github.com/KirtanPatel-26/leetcode/tree/master/0263-ugly-number) |
+| [0292-nim-game](https://github.com/KirtanPatel-26/leetcode/tree/master/0292-nim-game) |
 | [0371-sum-of-two-integers](https://github.com/KirtanPatel-26/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/KirtanPatel-26/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/KirtanPatel-26/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -535,6 +536,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/KirtanPatel-26/leetcode/tree/master/0292-nim-game) |
 | [0486-predict-the-winner](https://github.com/KirtanPatel-26/leetcode/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/KirtanPatel-26/leetcode/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/KirtanPatel-26/leetcode/tree/master/1406-stone-game-iii) |
@@ -659,4 +661,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/KirtanPatel-26/leetcode/tree/master/0451-sort-characters-by-frequency) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/KirtanPatel-26/leetcode/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/KirtanPatel-26/leetcode/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/KirtanPatel-26/leetcode/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/KirtanPatel-26/leetcode/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
