@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/KirtanPatel-26/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3477-fruits-into-baskets-ii](https://github.com/KirtanPatel-26/leetcode/tree/master/3477-fruits-into-baskets-ii) |
 | [3842-toggle-light-bulbs](https://github.com/KirtanPatel-26/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/KirtanPatel-26/leetcode/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/KirtanPatel-26/leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/KirtanPatel-26/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3886-sum-of-sortable-integers](https://github.com/KirtanPatel-26/leetcode/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/KirtanPatel-26/leetcode/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/KirtanPatel-26/leetcode/tree/master/3895-count-digit-appearances) |
 ## Number Theory
 |  |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/KirtanPatel-26/leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KirtanPatel-26/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/KirtanPatel-26/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3894-traffic-signal-color](https://github.com/KirtanPatel-26/leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
