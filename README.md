@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3033-modify-the-matrix](https://github.com/KirtanPatel-26/leetcode/tree/master/3033-modify-the-matrix) |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/KirtanPatel-26/leetcode/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3046-split-the-array](https://github.com/KirtanPatel-26/leetcode/tree/master/3046-split-the-array) |
+| [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/KirtanPatel-26/leetcode/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/KirtanPatel-26/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/KirtanPatel-26/leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/KirtanPatel-26/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
