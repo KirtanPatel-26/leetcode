@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/KirtanPatel-26/leetcode/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3028-ant-on-the-boundary](https://github.com/KirtanPatel-26/leetcode/tree/master/3028-ant-on-the-boundary) |
 | [3033-modify-the-matrix](https://github.com/KirtanPatel-26/leetcode/tree/master/3033-modify-the-matrix) |
+| [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/KirtanPatel-26/leetcode/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/KirtanPatel-26/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/KirtanPatel-26/leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/KirtanPatel-26/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/KirtanPatel-26/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/KirtanPatel-26/leetcode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [3028-ant-on-the-boundary](https://github.com/KirtanPatel-26/leetcode/tree/master/3028-ant-on-the-boundary) |
+| [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/KirtanPatel-26/leetcode/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/KirtanPatel-26/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3477-fruits-into-baskets-ii](https://github.com/KirtanPatel-26/leetcode/tree/master/3477-fruits-into-baskets-ii) |
 | [3842-toggle-light-bulbs](https://github.com/KirtanPatel-26/leetcode/tree/master/3842-toggle-light-bulbs) |
