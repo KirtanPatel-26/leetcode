@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KirtanPatel-26/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KirtanPatel-26/leetcode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/KirtanPatel-26/leetcode/tree/master/0035-search-insert-position) |
+| [0046-permutations](https://github.com/KirtanPatel-26/leetcode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/KirtanPatel-26/leetcode/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/KirtanPatel-26/leetcode/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/KirtanPatel-26/leetcode/tree/master/0074-search-a-2d-matrix) |
@@ -483,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/KirtanPatel-26/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0046-permutations](https://github.com/KirtanPatel-26/leetcode/tree/master/0046-permutations) |
 | [0089-gray-code](https://github.com/KirtanPatel-26/leetcode/tree/master/0089-gray-code) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/KirtanPatel-26/leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Binary Search
